@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - John Doe</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13b6ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101d22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for modern feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101d22; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #233f48; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #13b6ec; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111e22] dark:text-white font-display antialiased transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-[#233f48] bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 flex justify-center py-3">
+<div class="flex w-full max-w-[1200px] items-center justify-between">
+<div class="flex items-center gap-2 cursor-pointer">
+<div class="flex items-center justify-center size-8 rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight">John Doe</h2>
+</div>
+<!-- Desktop Menu -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Travaux</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">À propos</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex h-10 px-5 items-center justify-center rounded-lg bg-primary text-[#111e22] text-sm font-bold hover:bg-primary/90 transition-colors">
+<span class="truncate">Me recruter</span>
+</button>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden flex items-center justify-center p-2 text-current">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col items-center w-full">
+<!-- Hero Section -->
+<section class="w-full max-w-[1200px] px-4 md:px-10 py-12 md:py-20">
+<div class="@container">
+<div class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-16">
+<!-- Text Content -->
+<div class="flex flex-col gap-6 flex-1 text-center lg:text-left items-center lg:items-start">
+<div class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-bold text-primary w-fit mx-auto lg:mx-0">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                                    Disponible pour de nouveaux projets
+                                </div>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] tracking-[-0.03em]">
+                                    Transformer les idées en <span class="text-primary">Réalité Digitale</span>
+</h1>
+<p class="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-[600px] leading-relaxed">
+                                    Bonjour, je suis John. Product Designer Senior spécialisé en UI/UX et Architecture Front-end pour des applications web évolutives.
+                                </p>
+</div>
+<div class="flex flex-wrap justify-center lg:justify-start gap-3 mt-2">
+<button class="h-12 px-6 rounded-lg bg-primary text-[#111e22] text-base font-bold hover:brightness-110 transition-all flex items-center gap-2">
+<span>Voir mes projets</span>
+<span class="material-symbols-outlined text-sm">arrow_downward</span>
+</button>
+<button class="h-12 px-6 rounded-lg border border-gray-300 dark:border-gray-700 bg-transparent text-current text-base font-bold hover:bg-gray-100 dark:hover:bg-gray-800 transition-all flex items-center gap-2">
+<span>Télécharger CV</span>
+<span class="material-symbols-outlined text-sm">download</span>
+</button>
+</div>
+<!-- Social Proof / Mini Stats -->
+<div class="pt-6 flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+<div class="flex -space-x-3">
+<div class="size-8 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-300 bg-cover bg-center" data-alt="Portrait of a client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQ6QCWV-Y3YSIpCyjaKWnF7HN9tsTT03ivbwTmhqS0ULqVoaJ9VAHhNJd_CCKGKFAuaU6ZIG-wav8nsOqsodCvCYKeZw8NzHghH2Z7Hfp-ueEtITbjTtY2GzsFer7bAQIadQGi1KhxOUrauq5ixQiWZvFi-0r_8wdX-4mZ3H43ppHYfS1D7zR8_7CnQyoXLlfgaCXOz8SLXExXgHk1GdUA6WeoTrlH6_MCum03S3k-CXbG_QGqSWo62F_ce5KKuHwSFHziWSnPGso')"></div>
+<div class="size-8 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-300 bg-cover bg-center" data-alt="Portrait of a client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1W5gqI57BoyLWM-lRQIgtShkYyfJ16AhXafBTpmX7fyjxTG5Hja2V94tC24MO6NmiF6EVzcbkGcM-PmyLde5-JpC8OZK7V2Tppjx963UAGS3dCc61S9NJAm5TJqVVWfJ88mNhd52lFol6oK_iPrBeEQBmsIuGxwPAHf_uUEdq6F053MNf8CBn84FovsMv6ZEtLbEKno8IcWtMCUXH1LbIEjG0nHF4V9wGwdQLWYNUxbSTKlitYALNWOD5UZtGT6Y-XajDQJX2dkU')"></div>
+<div class="size-8 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-300 bg-cover bg-center" data-alt="Portrait of a client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2DDLOZ3VPnB1GnBgn2WbNIDTeNkw5b1GBikT1OqRofJgBEXfblYBi0RGjhbe2wLzF5dc5I3l_EPIGB-RpgbfY4wXqfFjeVTryqwCGL5VmmMHjdQ0oxJNCJK9HebTvYnVQwHvI8ucieDZtYDHRnbtLdHko_xmY0WDTzxR10xpP24LzALGzXHNDSfEybTZ7DvST7ZsX_0YoEgskQYq5lfnhhF1RSNQFYXUksfpGtZ2QqyEN-epaYIYzhn-vuDK4p_fRioLRTTu4HWY')"></div>
+<div class="size-8 rounded-full border-2 border-background-light dark:border-background-dark bg-primary text-[#111e22] flex items-center justify-center font-bold text-xs">+30</div>
+</div>
+<p>Clients satisfaits à travers le monde</p>
+</div>
+</div>
+<!-- Hero Image -->
+<div class="flex-1 w-full flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[500px] aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl shadow-primary/20 group">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center transform transition-transform duration-700 group-hover:scale-105" data-alt="Professional tech enthusiast working in a modern office environment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrzO6Kw_mjL2FTNrzGtWVea_GIK56E7iZEb9U16egdMipfkx0JhPDFX_B9-Ci4lZpqrdg6ex4ImEPzfJMj4fZT9GYWtQZs2o0Rzuf_x3ZRDEP4k8a6HkJEjMP88pnq-b78eZRWaM8JukyUWyMDLl5wnToxA7hAvl1LLFl9Xx2fDuVoitcK7BKPZkGkObGOGLNXe04XC_hE9GHHbVSmENrIx906GX-2JFSyjgs6KCvMFWJHW6_bUpumf1-y31tPpugnW4SQPb_nZrY');">
+</div>
+<!-- Floating Card 1 -->
+<div class="absolute bottom-6 left-6 right-6 z-20 bg-background-light/90 dark:bg-[#1a2c32]/90 backdrop-blur p-4 rounded-xl border border-gray-200 dark:border-gray-700 shadow-lg">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Projet Actuel</span>
+<span class="material-symbols-outlined text-green-500 text-sm">fiber_manual_record</span>
+</div>
+<p class="text-sm font-bold truncate">Refonte Dashboard Finance SaaS</p>
+<div class="w-full bg-gray-200 dark:bg-gray-700 h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="w-full bg-gray-100/50 dark:bg-[#0d161a] border-y border-gray-200 dark:border-[#233f48]">
+<div class="max-w-[1200px] mx-auto px-4 md:px-10 py-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex flex-col gap-1 items-center md:items-start text-center md:text-left">
+<p class="text-4xl font-bold tracking-tight text-primary">8+</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Années d'Expérience</p>
+</div>
+<div class="flex flex-col gap-1 items-center md:items-start text-center md:text-left">
+<p class="text-4xl font-bold tracking-tight text-primary">50+</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Projets Terminés</p>
+</div>
+<div class="flex flex-col gap-1 items-center md:items-start text-center md:text-left">
+<p class="text-4xl font-bold tracking-tight text-primary">30+</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Clients Heureux</p>
+</div>
+<div class="flex flex-col gap-1 items-center md:items-start text-center md:text-left">
+<p class="text-4xl font-bold tracking-tight text-primary">15</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Récompenses Design</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="w-full max-w-[1200px] px-4 md:px-10 py-16 md:py-24">
+<div class="flex flex-col gap-12">
+<div class="flex flex-col gap-3 text-center md:text-left max-w-2xl">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight">Mon Expertise</h2>
+<p class="text-gray-500 dark:text-gray-400 text-lg">
+                            Je combine design créatif et excellence technique pour livrer des produits numériques complets.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Service 1 -->
+<div class="group p-8 rounded-xl bg-white dark:bg-[#152329] border border-gray-100 dark:border-[#233f48] hover:border-primary/50 dark:hover:border-primary/50 transition-colors shadow-sm hover:shadow-lg hover:shadow-primary/5">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">design_services</span>
+</div>
+<h3 class="text-xl font-bold mb-3">UI/UX Design</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Création d'interfaces intuitives et esthétiques centrées sur l'expérience utilisateur et les objectifs business.</p>
+</div>
+<!-- Service 2 -->
+<div class="group p-8 rounded-xl bg-white dark:bg-[#152329] border border-gray-100 dark:border-[#233f48] hover:border-primary/50 dark:hover:border-primary/50 transition-colors shadow-sm hover:shadow-lg hover:shadow-primary/5">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Développement Web</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Développement front-end robuste utilisant les dernières technologies (React, Vue, Tailwind) pour des performances optimales.</p>
+</div>
+<!-- Service 3 -->
+<div class="group p-8 rounded-xl bg-white dark:bg-[#152329] border border-gray-100 dark:border-[#233f48] hover:border-primary/50 dark:hover:border-primary/50 transition-colors shadow-sm hover:shadow-lg hover:shadow-primary/5">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">devices</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Responsive Design</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Adaptation parfaite de vos projets sur tous les supports : desktop, tablette et mobile pour une accessibilité maximale.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="w-full bg-white dark:bg-[#0d161a] py-16 md:py-24 border-t border-gray-100 dark:border-[#233f48]">
+<div class="max-w-[1200px] mx-auto px-4 md:px-10 flex flex-col gap-10">
+<div class="flex flex-col md:flex-row justify-between items-end gap-4">
+<div class="flex flex-col gap-2">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight">Projets Récents</h2>
+<p class="text-gray-500 dark:text-gray-400">Une sélection de mes travaux les plus impactants.</p>
+</div>
+<a class="text-primary font-bold hover:underline flex items-center gap-1" href="#">
+                            Voir tout le portfolio 
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+<!-- Project 1 -->
+<div class="flex flex-col group cursor-pointer">
+<div class="w-full aspect-video rounded-xl overflow-hidden bg-gray-200 dark:bg-gray-800 relative mb-4">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Modern financial dashboard interface on a laptop screen" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-LrGR7XaIM26iygS8Ruv_RpcunNToo-rgjoKmErpCYTiZ9Z3d9CJ0bH6Cs9IdjuncJOAxVV9T-tG6F9o_HQVtDoNRqqVMLfSyuYyzel8z08XpHp1UbW7kSJCpW3sLza5zk76jVSV5RBFMuC6yRfgK0YutoiJCDJdz32sP7drcEJ01IWQEUhlbZhCADdSCCCulqvm5Yh43wPwoRAmg8LpB1C6pvjoV0_T4kFk5y3EUtNj1Tg_gDiH5SS47QQ2bSPYBrQb9_GBntFE');">
+</div>
+<div class="absolute top-3 right-3 z-20 opacity-0 group-hover:opacity-100 transition-opacity bg-white/90 dark:bg-black/80 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<h3 class="text-xl font-bold group-hover:text-primary transition-colors">Fintech Dashboard</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">UI/UX Design • React Development</p>
+</div>
+<!-- Project 2 -->
+<div class="flex flex-col group cursor-pointer">
+<div class="w-full aspect-video rounded-xl overflow-hidden bg-gray-200 dark:bg-gray-800 relative mb-4">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Clean e-commerce product page layout showing furniture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFyzuZl1GMyu0UyinsrD0R5Zg4NBFFC3FIIcg7wmYNywNDHWPZnrxNCJyo2bbeU-HJ-FElSH49_GZ00ye314Yax64PztZNEOgoVaPEMPQdaTWohEAMiNV9NDYD9z2Dc-vVPM17WfzwPmKwW9eivYUz5HsFsvB1liWwc4ASNOTy-xkgIZxWSWlItS0_tOhBvUT6_xcdlm436stp4j_Q-FK-F0Q7_wJdtREMC7vSNAIbiSIwehpxOvL8VhfwtvbMuXGC6adGY1eDMfk');">
+</div>
+<div class="absolute top-3 right-3 z-20 opacity-0 group-hover:opacity-100 transition-opacity bg-white/90 dark:bg-black/80 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<h3 class="text-xl font-bold group-hover:text-primary transition-colors">E-commerce Redesign</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">Web Design • Shopify Integration</p>
+</div>
+<!-- Project 3 -->
+<div class="flex flex-col group cursor-pointer">
+<div class="w-full aspect-video rounded-xl overflow-hidden bg-gray-200 dark:bg-gray-800 relative mb-4">
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Mobile application interface for health tracking on a smartphone" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBUef1t71FQ1o9thICoBMDgqPwQx5dAWBH-lfrjX3leFV1r-vAoiCztzTWrlp0NbBumj5GkhtsxEh70A1JgV76CjD_pCZy4I8ADaF8KpkDZHzDDlmM3oysG-j9U3B15djiZ-T2qg7UimQrIhZmBryOTw9Yfk8yZk94kRlEpUIZm1ATtC6EfRuBnyN7GQtqBhovGT02dZniserdqe1gMAn_IVes-DZ2msGA1MfGbsS6Bztk4nqDBxoQXRQoWS0fvNrhu2Xx5zAPDONQ');">
+</div>
+<div class="absolute top-3 right-3 z-20 opacity-0 group-hover:opacity-100 transition-opacity bg-white/90 dark:bg-black/80 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<h3 class="text-xl font-bold group-hover:text-primary transition-colors">Health &amp; Fitness App</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">Mobile App Design • Prototyping</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action Banner -->
+<section class="w-full px-4 md:px-10 pb-16 md:pb-24 pt-8 bg-white dark:bg-[#0d161a]">
+<div class="max-w-[1200px] mx-auto rounded-2xl bg-[#111e22] dark:bg-[#152329] p-8 md:p-16 relative overflow-hidden flex flex-col items-center text-center gap-6 border border-gray-800">
+<!-- Abstract Background Pattern -->
+<div class="absolute top-0 right-0 -mt-10 -mr-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 -mb-10 -ml-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<h2 class="text-white text-3xl md:text-5xl font-bold relative z-10">Prêt à lancer votre projet ?</h2>
+<p class="text-gray-400 text-lg max-w-xl relative z-10">Discutons de vos besoins et voyons comment nous pouvons travailler ensemble pour créer quelque chose d'unique.</p>
+<button class="relative z-10 h-12 px-8 rounded-lg bg-primary text-[#111e22] text-base font-bold hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+                        Commencer maintenant
+                    </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-gray-200 dark:border-[#233f48] bg-background-light dark:bg-background-dark py-12">
+<div class="max-w-[1200px] mx-auto px-4 md:px-10">
+<div class="flex flex-col md:flex-row justify-between gap-8 mb-12">
+<div class="flex flex-col gap-4 max-w-xs">
+<div class="flex items-center gap-2 text-current">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<span class="text-lg font-bold">John Doe</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">
+                            Créer des expériences numériques significatives qui allient design et performance.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-sm uppercase tracking-wider text-gray-400">Navigation</h4>
+<div class="flex flex-col gap-2">
+<a class="text-sm hover:text-primary transition-colors" href="#">Accueil</a>
+<a class="text-sm hover:text-primary transition-colors" href="#">À propos</a>
+<a class="text-sm hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm hover:text-primary transition-colors" href="#">Portfolio</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-sm uppercase tracking-wider text-gray-400">Contact</h4>
+<div class="flex flex-col gap-2">
+<a class="text-sm hover:text-primary transition-colors" href="#">hello@johndoe.com</a>
+<a class="text-sm hover:text-primary transition-colors" href="#">+33 1 23 45 67 89</a>
+<div class="flex gap-4 mt-2">
+<a aria-label="LinkedIn" class="text-gray-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+</a>
+<a aria-label="Twitter" class="text-gray-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a aria-label="GitHub" class="text-gray-400 hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-[#233f48] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2023 John Doe Portfolio. Tous droits réservés.</p>
+<div class="flex gap-6 text-sm text-gray-500 dark:text-gray-400">
+<a class="hover:text-primary" href="#">Mentions légales</a>
+<a class="hover:text-primary" href="#">Confidentialité</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

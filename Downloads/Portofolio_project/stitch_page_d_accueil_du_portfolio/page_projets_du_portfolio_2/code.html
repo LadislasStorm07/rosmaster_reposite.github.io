@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Mes Projets</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13b6ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101d22",
+                        "card-dark": "#16262c",
+                        "text-secondary": "#92bbc9"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111e22] dark:text-white antialiased selection:bg-primary selection:text-background-dark transition-colors duration-300">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-[#e0e0e0] dark:border-[#233f48] bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between mx-auto max-w-[1280px]">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Portfolio</h2>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Accueil</a>
+<a class="text-sm font-medium text-primary" href="#">Projets</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">À propos</a>
+</nav>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:bg-opacity-90 transition-all shadow-[0_0_15px_rgba(19,182,236,0.3)]">
+<span class="truncate">Démarrer un projet</span>
+</button>
+</div>
+<button class="md:hidden text-current">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center">
+<div class="w-full max-w-[1280px] px-4 md:px-10 py-10 flex flex-col gap-10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 border-b border-[#e0e0e0] dark:border-[#233f48] pb-8">
+<div class="flex max-w-2xl flex-col gap-3">
+<h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tight">Mes Projets</h1>
+<p class="text-gray-600 dark:text-text-secondary text-lg font-normal leading-relaxed">
+                            Découvrez une collection de projets où design et stratégie se rencontrent pour créer de la valeur. Explorez mes réalisations récentes.
+                        </p>
+</div>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-6 transition-transform hover:scale-105 active:scale-95">
+<p class="text-background-dark text-sm font-bold">Tous</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#1f2e35] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#2a3d46]">
+<p class="text-gray-700 dark:text-white text-sm font-medium">Web Design</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#1f2e35] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#2a3d46]">
+<p class="text-gray-700 dark:text-white text-sm font-medium">Branding</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#1f2e35] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#2a3d46]">
+<p class="text-gray-700 dark:text-white text-sm font-medium">Photographie</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#1f2e35] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#2a3d46]">
+<p class="text-gray-700 dark:text-white text-sm font-medium">Développement</p>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern laptop displaying data analytics dashboard on screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1eGf0-Dc9Yh24-Px1V3ee_CARVgI1BWBPfn0RqohI0LacCuW8ZEv31P-UZ_saDqd2j3uRfoqWmi5kiqrFfHWwL9d4_n5cTaZEJCdwisfw5ZffmjuPe_iI6CWGx6I7Kimc0B5Wiasd0uTMin79Xa2h_n3RmwELOZesv8822XXQT7YLY6P0CkO5OrK-l71gfACaZfGas_ZwwNItcsJmPiKuuXQrkfNDgYQ8eJaMMUHA2pwjNrAEnGHmVuUUBhq1N_AoPbttSpeoIUE");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Web Design</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Redesign E-commerce</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Refonte complète de l'expérience utilisateur pour une marque de mode internationale, augmentant les conversions de 25%.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of financial graphs and charts on a monitor" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_FJ7xaOmZAEb0wp9KMa3qKolPdqjo0Xi16ImwcAKPLuyMkwDNx63ppY18jFvUXx9tI7kS2raj9veypoQLcTCbTSN9yOg-sqcuIw7K5cw1m1ZIbPTCAJfawR4a9I-b0Vu-EAuAxZkBGx8xMIbufVRcGu47DjArPwXEzHkh2iuhp3H_LfQNq4wqcCWcuBaLlWE0zbs6ntPYUx5iyHFmYQKTn_33uhhu8hgd0Hi7T-CQeDMddMu35oIx4znhKTInO_pbaYU3T7YkWLo");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Développement</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Application Finance</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Une application de gestion financière personnelle avec tableau de bord en temps réel et intégrations bancaires sécurisées.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Abstract blue liquid waves digital art background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSeTCBMddL2Sp8AjWndkbXWeB5t82mWYzR8KZZztcSbakh-6_3qtykmtbC1GZH3-FHTorQdaS-si-439fSGbVC9Z68Y3rih10EYDTrpknQrtTtRA9ld5_wPFc9Yxne0pwSWcWOsnaDP_LsMQNM8fBp59o3cJtd0E_OzbTVK9ITL8jk360ZGDZEGlgKTXCswprG0q6PM0Tuj2G0wBUP9ROIK5YMFdpMD64BTQF8qNX3cphlPifTBrlKgW8xzYNP3PuEFLHHmEBj3dg");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Branding</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Identité Visuelle Tech</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Création d'un branding futuriste et minimaliste pour une startup spécialisée dans l'intelligence artificielle générative.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Two people collaborating pointing at laptop screen in office" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmpBZJoX8Kw_RvQA3l3nL29z7zi2ytQQGHpWeORVNnR_bPFBVFlNIcLLz3FT6xUPCB6R7ierx8JqsfF6NU-xschD6ktk2ym8HvPgtQLJy9Fc4zzHgb8-j5vuJiJAq_zgWzz0tKLnaytgzcTFUSy_R6LSyp8Ic8sk6iwdl4Ug1ay03PjQQFZlxgkbiVVNMCRQawTh5JNkE-uYqtigDLJ_MdksThViYp4SLOlUXHopgnakqu2N6aJ777n4w5FeSrDvHnUWK1w60hOkw");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Web Design</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Plateforme SaaS B2B</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Design d'interface pour une solution de gestion logistique complexe, simplifiant les flux de travail quotidiens.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxury hotel lobby interior with modern furniture design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbSAOlanUR4jAHok8dXd0031M40A6ghE5NA5u6auW9gfpQJJh0WVSyXy5hEPqVI4IDAPPCfimFlTtY18lriyZ67UjxdG7tJDZfUgbmahIPLhhDCOmdpJyWcPBstB7lV8SHOT0V4kG4RyrOHXxD-smAxwf5hN7YgwuEWZKBQ51V7wfCjOwLLdQmHyzXhFS9lfgYrEc4fV1K8HTV54k4XUYwn-GFnyfnhzjf6yNGQ8odHqMK1fqQFjVF1RxLLLiUR8QkgJy8hF1DHao");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Photographie</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Shooting Hôtel Luxe</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Série de photographies d'architecture intérieure pour le lancement du nouveau site web d'un hôtel 5 étoiles.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+<a class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-card-dark transition-all hover:shadow-2xl hover:-translate-y-2 border border-[#e0e0e0] dark:border-[#233f48]" href="#">
+<div class="relative w-full aspect-video overflow-hidden bg-gray-800">
+<div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-105" data-alt="Programmer coding on a backlit mechanical keyboard at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_QH3Q1trlN6qLzJRvWw8gboaMHsRck2VViVxqykclnJcA-GqUgytl3S4ti0GBoyrnFUuidw0e-xsNSpAjNIv9-z5vtCRZ7TegJuTn3oq-LuyVHis7T1atHZDcgRO0qYG6R4E4ZpUGIOeBdeGhwfnmdChJqsSPbPDc9w0dpAApUkwCE2NAMoHW-saEl-HBoa8cLyuPYujHjRxz4waBlbn7NGfS-ycNygFduiQO6nBrxq33XnKBhKVvjgUcr3iT_OEFEkCGjw0bFV8");'></div>
+</div>
+<div class="flex flex-col flex-1 p-6 md:p-8 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold tracking-wider text-primary uppercase">Développement</span>
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Dashboard Analytique</h3>
+<p class="text-gray-500 dark:text-text-secondary text-base leading-relaxed line-clamp-2">Développement front-end d'un outil de visualisation de données big data pour les décideurs stratégiques.</p>
+</div>
+<div class="mt-auto pt-2">
+<span class="inline-flex items-center justify-center rounded-lg h-10 px-6 bg-transparent border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white text-sm font-bold group-hover:bg-primary group-hover:border-primary group-hover:text-background-dark transition-all">
+                                Voir le projet
+                            </span>
+</div>
+</div>
+</a>
+</div>
+</div>
+</main>
+<footer class="w-full py-20 px-4 md:px-10 bg-white dark:bg-[#0c161a] border-t border-[#e0e0e0] dark:border-[#233f48]">
+<div class="max-w-4xl mx-auto flex flex-col items-center text-center gap-8">
+<div class="flex flex-col gap-4">
+<h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#111e22] dark:text-white">
+                        Prêt à lancer votre projet ?
+                    </h2>
+<p class="text-lg text-gray-600 dark:text-text-secondary max-w-2xl mx-auto">
+                        Collaborons ensemble pour donner vie à vos idées. Que ce soit pour une refonte complète ou un nouveau produit, je suis là pour vous accompagner.
+                    </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<button class="flex items-center justify-center rounded-lg h-12 px-8 bg-primary text-background-dark text-base font-bold hover:bg-opacity-90 transition-all shadow-[0_4px_20px_rgba(19,182,236,0.3)]">
+                        Contactez-moi
+                    </button>
+<button class="flex items-center justify-center rounded-lg h-12 px-8 bg-transparent border-2 border-[#111e22] dark:border-white text-[#111e22] dark:text-white text-base font-bold hover:bg-[#111e22] hover:text-white dark:hover:bg-white dark:hover:text-background-dark transition-all">
+                        Voir mon CV
+                    </button>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

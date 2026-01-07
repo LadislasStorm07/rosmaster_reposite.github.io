@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>À propos de moi - Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13b6ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101d22",
+                        "surface-dark": "#18282e",
+                        "border-dark": "#233f48"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111e22] dark:text-white overflow-x-hidden flex flex-col min-h-screen">
+<!-- Navigation -->
+<div class="w-full flex justify-center border-b border-solid border-gray-200 dark:border-border-dark bg-background-light dark:bg-background-dark sticky top-0 z-50">
+<div class="flex max-w-[960px] flex-1 items-center justify-between px-4 py-3 lg:px-10">
+<div class="flex items-center gap-4 text-[#111e22] dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined !text-[28px]">design_services</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Portfolio</h2>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Accueil</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Projets</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">À propos</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Services</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#111e22] text-sm font-bold leading-normal hover:opacity-90 transition-opacity">
+<span class="truncate">Me contacter</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden text-[#111e22] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</div>
+</div>
+<main class="flex-grow flex flex-col items-center w-full">
+<!-- Hero Section: Intro & Photo -->
+<section class="w-full flex justify-center py-10 md:py-16 px-4 md:px-10">
+<div class="max-w-[960px] flex flex-col-reverse md:flex-row gap-10 items-center w-full">
+<div class="flex flex-col gap-6 flex-1 text-left">
+<div class="flex flex-col gap-2">
+<span class="text-primary font-bold tracking-wider uppercase text-sm">Mon Histoire</span>
+<h1 class="text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
+                            Plus qu'un designer, un partenaire stratégique.
+                        </h1>
+<div class="text-base md:text-lg text-gray-600 dark:text-gray-300 font-normal leading-relaxed flex flex-col gap-4 mt-2">
+<p>
+                                Je m'appelle Alex, un designer produit passionné avec plus de 5 ans d'expérience dans la création d'interfaces numériques intuitives. Mon objectif n'est pas seulement de faire "joli", mais de résoudre de vrais problèmes utilisateurs.
+                            </p>
+<p>
+                                J'ai travaillé avec des startups en pleine croissance et des entreprises établies pour transformer des idées complexes en produits simples et élégants.
+                            </p>
+</div>
+</div>
+<div class="flex flex-wrap gap-4 pt-2">
+<button class="flex h-12 items-center justify-center rounded-lg px-6 bg-primary text-[#111e22] text-base font-bold hover:bg-opacity-90 transition-all shadow-[0_0_15px_rgba(19,182,236,0.3)]">
+<span class="truncate">Télécharger mon CV</span>
+</button>
+<button class="flex h-12 items-center justify-center rounded-lg px-6 border border-gray-300 dark:border-border-dark bg-transparent text-[#111e22] dark:text-white text-base font-bold hover:bg-gray-100 dark:hover:bg-surface-dark transition-all">
+                            Voir mes projets
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-[400px] flex justify-center md:justify-end relative group">
+<!-- Decorative Elements -->
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-blue-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative w-full aspect-[4/5] md:aspect-square bg-cover bg-center rounded-2xl border border-gray-200 dark:border-border-dark shadow-2xl overflow-hidden" data-alt="Professional portrait of a man smiling in a modern office setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9jkFEYez6E_385Y49iTsLVKZpc7v99fYyJ7YEsLVevCRyHvqb2_bxuAYKk1NxmK6K-4Au8UaVYkQ4mYx1u1OonqxDu2mhAA_hMRty5w0y38mcUidh07cC2mJycoSerNjz_PRlz0Ts_AJRLl5YFwqGGVTo83Iq5FlMaWh_Wr8Nc7Lrb2rUSdCU-wRdmqoFIkBr9ytimUKsoLJxv4nJhlZ7332pl5JzIcvwTW52hktfIeyM1c1r_sY8RSZkdCN4Ih0CXLa8LTt443M");'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-60"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="w-full flex justify-center px-4 pb-12">
+<div class="max-w-[960px] w-full">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="flex flex-col gap-1 rounded-xl p-6 bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:border-primary/50 transition-colors">
+<div class="text-primary mb-2">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<p class="text-3xl font-bold leading-tight">5+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Années d'expérience</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-6 bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:border-primary/50 transition-colors">
+<div class="text-primary mb-2">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<p class="text-3xl font-bold leading-tight">50+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Projets livrés</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-6 bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark shadow-sm hover:border-primary/50 transition-colors">
+<div class="text-primary mb-2">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</div>
+<p class="text-3xl font-bold leading-tight">30+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Clients satisfaits</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Block -->
+<section class="w-full flex justify-center py-12 bg-primary/5 border-y border-primary/10">
+<div class="max-w-[800px] px-6 text-center">
+<span class="material-symbols-outlined text-primary !text-5xl mb-4 opacity-50">format_quote</span>
+<h3 class="text-2xl md:text-3xl font-bold italic leading-relaxed text-[#111e22] dark:text-white">
+                    "Le design n'est pas seulement l'apparence ou le ressenti. Le design, c'est <span class="text-primary">comment ça marche</span>."
+                </h3>
+<p class="mt-6 text-gray-500 dark:text-gray-400 font-medium">— Ma philosophie de travail, inspirée par Steve Jobs</p>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="w-full flex justify-center py-16 px-4">
+<div class="max-w-[960px] w-full flex flex-col gap-10">
+<h2 class="text-2xl md:text-3xl font-bold text-center md:text-left">Mes Compétences</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+<!-- Column 1: Technical/Design -->
+<div class="flex flex-col gap-6">
+<h3 class="text-lg font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">brush</span>
+                            Design &amp; Conception
+                        </h3>
+<div class="flex flex-col gap-4">
+<!-- Skill Item -->
+<div class="bg-white dark:bg-surface-dark p-4 rounded-lg border border-gray-200 dark:border-border-dark">
+<div class="flex justify-between mb-2">
+<span class="font-medium text-sm">UI Design &amp; Systèmes Visuels</span>
+<span class="text-primary text-sm font-bold">95%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-[#111e22] rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 95%"></div>
+</div>
+</div>
+<!-- Skill Item -->
+<div class="bg-white dark:bg-surface-dark p-4 rounded-lg border border-gray-200 dark:border-border-dark">
+<div class="flex justify-between mb-2">
+<span class="font-medium text-sm">UX Research &amp; Prototypage</span>
+<span class="text-primary text-sm font-bold">90%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-[#111e22] rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+</div>
+</div>
+<!-- Skill Item -->
+<div class="bg-white dark:bg-surface-dark p-4 rounded-lg border border-gray-200 dark:border-border-dark">
+<div class="flex justify-between mb-2">
+<span class="font-medium text-sm">Motion Design</span>
+<span class="text-primary text-sm font-bold">75%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-[#111e22] rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2: Tools & Soft Skills -->
+<div class="flex flex-col gap-6">
+<h3 class="text-lg font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">build</span>
+                            Outils &amp; Méthodologies
+                        </h3>
+<div class="flex flex-wrap gap-2 content-start">
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Figma</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Adobe CC</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Webflow</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">HTML/CSS</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Tailwind CSS</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Agile / Scrum</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Jira</span>
+<span class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-border-dark text-sm font-medium hover:border-primary transition-colors cursor-default">Accessibilité (A11y)</span>
+</div>
+<div class="mt-4 p-5 rounded-lg bg-gradient-to-r from-background-dark to-surface-dark border border-border-dark">
+<h4 class="text-sm font-bold text-white mb-2">Langues</h4>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-sm text-gray-300">Français (Natif)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blue-500"></span>
+<span class="text-sm text-gray-300">Anglais (C1)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline / Experience Section -->
+<section class="w-full flex justify-center py-12 px-4 bg-gray-50 dark:bg-[#0c161a] border-t border-gray-200 dark:border-border-dark">
+<div class="max-w-[960px] w-full">
+<h2 class="text-2xl md:text-3xl font-bold mb-10 text-center md:text-left">Mon Parcours Professionnel</h2>
+<div class="grid grid-cols-[40px_1fr] gap-x-4 md:gap-x-6 px-0 md:px-4">
+<!-- Item 1 -->
+<div class="flex flex-col items-center gap-1 pt-1">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-dark border border-primary text-primary shadow-[0_0_10px_rgba(19,182,236,0.2)] z-10">
+<span class="material-symbols-outlined !text-[20px]">verified_user</span>
+</div>
+<div class="w-[2px] bg-gradient-to-b from-primary/50 to-border-dark h-full grow min-h-[60px]"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<div class="bg-white dark:bg-surface-dark p-5 rounded-xl border border-gray-200 dark:border-border-dark hover:border-primary/40 transition-colors">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<p class="text-[#111e22] dark:text-white text-lg font-bold leading-normal">Senior Product Designer</p>
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold rounded-full mt-2 sm:mt-0 w-fit">2021 - Présent</span>
+</div>
+<p class="text-primary font-medium text-sm mb-3">TechFlow Solutions</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+                                Leadership de l'équipe design pour la refonte complète de la plateforme SaaS. Mise en place d'un Design System évolutif et augmentation du taux de conversion de 15%.
+                            </p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-border-dark h-4"></div>
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-dark border border-border-dark text-gray-400 z-10">
+<span class="material-symbols-outlined !text-[20px]">palette</span>
+</div>
+<div class="w-[2px] bg-border-dark h-full grow min-h-[60px]"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<div class="bg-white dark:bg-surface-dark p-5 rounded-xl border border-gray-200 dark:border-border-dark hover:border-primary/40 transition-colors">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<p class="text-[#111e22] dark:text-white text-lg font-bold leading-normal">UX Designer</p>
+<span class="inline-block px-3 py-1 bg-gray-100 dark:bg-background-dark text-gray-500 text-xs font-bold rounded-full mt-2 sm:mt-0 w-fit">2018 - 2021</span>
+</div>
+<p class="text-gray-500 dark:text-[#92bbc9] font-medium text-sm mb-3">CreativeStudio Agency</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+                                Conception d'expériences utilisateurs pour des clients e-commerce majeurs. Réalisation de tests utilisateurs et wireframing haute fidélité.
+                            </p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col items-center gap-1 pb-2">
+<div class="w-[2px] bg-border-dark h-4"></div>
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-dark border border-border-dark text-gray-400 z-10">
+<span class="material-symbols-outlined !text-[20px]">code</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col pb-2">
+<div class="bg-white dark:bg-surface-dark p-5 rounded-xl border border-gray-200 dark:border-border-dark hover:border-primary/40 transition-colors">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+<p class="text-[#111e22] dark:text-white text-lg font-bold leading-normal">Junior UI Designer</p>
+<span class="inline-block px-3 py-1 bg-gray-100 dark:bg-background-dark text-gray-500 text-xs font-bold rounded-full mt-2 sm:mt-0 w-fit">2016 - 2018</span>
+</div>
+<p class="text-gray-500 dark:text-[#92bbc9] font-medium text-sm mb-3">WebSolutions Inc.</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+                                Création d'interfaces web responsives et d'identités visuelles. Collaboration étroite avec les développeurs front-end.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Footer -->
+<footer class="w-full bg-white dark:bg-[#080f12] py-12 px-4 border-t border-gray-200 dark:border-border-dark mt-auto">
+<div class="max-w-[960px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-center md:text-left">
+<h3 class="text-xl font-bold text-[#111e22] dark:text-white mb-2">Prêt à collaborer ?</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Discutons de votre prochain projet autour d'un café virtuel.</p>
+</div>
+<div class="flex gap-4">
+<a class="p-3 rounded-full bg-gray-100 dark:bg-surface-dark text-[#111e22] dark:text-white hover:text-primary transition-colors border border-transparent hover:border-primary" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="p-3 rounded-full bg-gray-100 dark:bg-surface-dark text-[#111e22] dark:text-white hover:text-primary transition-colors border border-transparent hover:border-primary" href="#">
+<span class="material-symbols-outlined">link</span>
+</a> <!-- Represents LinkedIn/Social -->
+</div>
+</div>
+<div class="max-w-[960px] mx-auto mt-8 pt-8 border-t border-gray-200 dark:border-gray-800 text-center">
+<p class="text-xs text-gray-400">© 2023 Portfolio Design. Tous droits réservés.</p>
+</div>
+</footer>
+</main>
+</body></html>

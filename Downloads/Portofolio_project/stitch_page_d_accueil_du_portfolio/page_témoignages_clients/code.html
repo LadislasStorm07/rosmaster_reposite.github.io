@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Témoignages Clients - Portfolio</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13b6ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101d22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111e22; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #233f48; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #13b6ec; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111e22] dark:text-white font-display overflow-x-hidden">
+<div class="relative flex min-h-screen w-full flex-col group/design-root">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-[#233f48] bg-background-light/80 dark:bg-background-dark/95 backdrop-blur-md">
+<div class="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">diamond</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight text-[#111e22] dark:text-white">AlexPortfolio</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-white transition-colors" href="#">Accueil</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-white transition-colors" href="#">Projets</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-white transition-colors" href="#">Services</a>
+<a class="text-sm font-medium text-primary font-bold dark:text-white" href="#">Témoignages</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-[#111e22] transition-transform hover:scale-105 active:scale-95 shadow-[0_0_15px_rgba(19,182,236,0.3)]">
+                            Démarrer un projet
+                        </button>
+<button class="md:hidden p-2 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Header Section -->
+<section class="relative px-4 py-16 sm:px-6 lg:px-8 bg-background-light dark:bg-background-dark">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 -mr-20 -mt-20 h-96 w-96 rounded-full bg-primary/5 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 h-96 w-96 rounded-full bg-primary/5 blur-3xl"></div>
+<div class="relative mx-auto max-w-3xl text-center">
+<div class="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-medium text-primary mb-6">
+<span class="mr-1 h-1.5 w-1.5 rounded-full bg-primary animate-pulse"></span>
+                        Confiance &amp; Résultats
+                    </div>
+<h1 class="text-4xl font-extrabold tracking-tight text-[#111e22] dark:text-white sm:text-5xl lg:text-6xl mb-6">
+                        Ce que disent <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">mes clients</span>
+</h1>
+<p class="text-lg text-gray-600 dark:text-[#92bbc9] max-w-2xl mx-auto">
+                        La satisfaction de mes partenaires est ma priorité absolue. Découvrez les retours d'expérience de ceux qui m'ont fait confiance pour transformer leur vision en réalité digitale.
+                    </p>
+</div>
+</section>
+<!-- Testimonials Grid -->
+<section class="px-4 pb-24 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-[1280px]">
+<!-- Key Stats -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16 border-y border-gray-200 dark:border-[#233f48] py-8">
+<div class="text-center">
+<p class="text-3xl font-bold text-[#111e22] dark:text-white">50+</p>
+<p class="text-sm text-gray-500 dark:text-[#92bbc9] mt-1">Projets Livrés</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-bold text-[#111e22] dark:text-white">98%</p>
+<p class="text-sm text-gray-500 dark:text-[#92bbc9] mt-1">Clients Satisfaits</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-bold text-[#111e22] dark:text-white">5ans</p>
+<p class="text-sm text-gray-500 dark:text-[#92bbc9] mt-1">D'expérience</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-bold text-[#111e22] dark:text-white">24/7</p>
+<p class="text-sm text-gray-500 dark:text-[#92bbc9] mt-1">Support Réactif</p>
+</div>
+</div>
+<!-- Reviews Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Review Card 1 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "Un travail exceptionnel ! La communication était fluide et le résultat final a dépassé toutes nos attentes. Je recommande vivement pour tout projet de design UI/UX complexe."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="h-12 w-12 rounded-full bg-cover bg-center ring-2 ring-primary/20" data-alt="Portrait of Sophie Martin smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrumqAzSfuhP9Tr3aFZIzTdizMM1j4GVNfY-TFRy4QtkapucbXWENj2E5VAc4mHfHh3V0VGWzJ0jfwB201e8f1m4MqXmpmsDD4v5cotyovo9mqIWKUnTKCsXQo-2LKrLT0djhMXSwwXjf1Ib8wpWri9PBm3z_tjJwg72xg5fcXOjJXcq1semcRSkVbFj5-bzypl8g1QIn0MT3kbnJju0wUMLkUueFbRSYh8_fkX5GUwKjlZYm0ch9RgvTJ4XwI8dsmzke-N1JVNV8');"></div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Sophie Martin</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">CMO, TechFlow</p>
+</div>
+<div class="ml-auto">
+<img alt="Company Logo" class="h-4 opacity-50 grayscale invert dark:invert-0" data-alt="Google logo grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtsPyu1dW505jxe0NwgRiUeFA2N2xQoXTDK4gxwTW0te3veCPIJxyaGwE6lhqlzoFBKdyWG892mVgU2hOKEzIOJQSXp7pAPCfUy5exjrC9UUx79mWw7o542J1zMholJ9tOwbe-iFS4ffZlECha4_eo1CcQK48zGr01kL3plRH-0A2ruyqmyF3qAv29Hn-FKIlxzhmVixi32TawoFkpNkjHfZnjEyhhNF_Kpm4l_hjnD8mtV6SPMTQVxK6aUh2VPuNRhGa3_kj5sEY"/>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "Une expertise technique impressionnante. Le projet a été livré en avance et sans aucun bug critique. Très professionnel dans la gestion des délais et des ressources."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="h-12 w-12 rounded-full bg-cover bg-center ring-2 ring-primary/20" data-alt="Portrait of Thomas Dubois serious look" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkjsqe8sjzQVbLF21Ccrj9cYce9XvKWp7XosGxX5VLV3j2gCReuX0jn8Vm6ANxHffYYyyxgpDrmO0Z5awAp9hLSbbgMY5FccNdC29Sn_6tSK5nQAK94wSF_dMSBUjgCaXaW-pjJ-n4dA3XY356l-LUjj9f5UjZVgROxDie5ju-xG6cSfEozN25_MGVCqFipoKbOkmjGNasIRTMW6bLB6mbynOw1r7Zsj2u8dLK1oI9nI0prnVPtIaWnDKwE8sP9cgqm5l26NmkGt4');"></div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Thomas Dubois</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">CTO, InnovateWeb</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-600 text-2xl">verified</span>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star_half</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "Très bonne collaboration. A su comprendre nos besoins rapidement et proposer des solutions créatives adaptées à notre image de marque. Je ferai appel à nouveau."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="h-12 w-12 rounded-full bg-cover bg-center ring-2 ring-primary/20" data-alt="Portrait of Julie Lefevre smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB18Faasg9_3d56j0Ih6eybG7EsARsM9pay2ugJFj2NYL8ADgK8XreFF4AikW9hEyKDM-LspTgavaeQG2cEjZx8uMYrOAX7WAmdR8hOXUT7rRBFK98B7WCrCJDqDgrGO9vJNzOZXuaZtabBOyX7lBWy8ZpypLCt1kzUUnpUyLsUNvIxxuE7W_xSgifd_8KRzQ9lJpi7DgUTBSTQEB25gYcGMOUF6umTD6wvdfoiR7iu8j8ih8N_vSpYwZ4Lal6CRlDnsk30btMsMFw');"></div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Julie Lefevre</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">CEO, StartupX</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-600 text-2xl">verified</span>
+</div>
+</div>
+</div>
+<!-- Review Card 4 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "La refonte de notre application a été un succès total grâce à votre sens du détail. L'expérience utilisateur est maintenant fluide et moderne."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="h-12 w-12 rounded-full bg-cover bg-center ring-2 ring-primary/20" data-alt="Portrait of Marc Durand serious look" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAAHhR9CmANGzqOUSddfcaDEyRPOcSYbClWF_80oYieeAp9UbtVttEcVSgv5cG6RdqR2RjMHUBlV0-GbYlYRq-0QDAZ6-XR13mbBzqJ9rqgt9KSU7DGD_OcSdFzJ214VB8Hwe4xoq7pQtLIC0zpq0RreKwpYJlvPTdcqcWC0k8nIg1OjrkJq5T0cK1sgfzIvrTkq1x8m4515D5SmNMG8lKmRVjkN3wTD9-mCamcAqt-spqR_IDhWyyIsPd_vo2_Md5VUfRDk_HoSyA');"></div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Marc Durand</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">Product Lead, AppCo</p>
+</div>
+<div class="ml-auto">
+<img alt="Company Logo" class="h-4 opacity-50 grayscale invert dark:invert-0" data-alt="Amazon logo grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKq-6sKdlAJr-7g3s2UVtkaaVz0w4I6APmDWw_UVR_tGG2s38sRDIkjX4p22CILWNuWXUYyy-ivW1sSPjLV-6HAsHuSWFQA0AxkK2AQJxQwnhVyMCc8cB17ye3g81DwLKJDb7_FR9U_J3Y5kSPD2EIlyC3_sqBZPQz--x41NVPvhiZmHDCkbuDNlRsnucgGDcqGeBMEDhRpbZw-WsGiqoypm0VkGDadFfo-uP2Kdy4n8Wf-Xq8xCGMG1V7TVgCdJTuxqdMymb0akU"/>
+</div>
+</div>
+</div>
+<!-- Review Card 5 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "Nous avons particulièrement apprécié la transparence tout au long du processus. Les livrables intermédiaires nous ont permis d'ajuster le tir rapidement."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary font-bold ring-2 ring-primary/20">
+                                    EL
+                                </div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Élise Lambert</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">Directrice Artistique</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-600 text-2xl">verified</span>
+</div>
+</div>
+</div>
+<!-- Review Card 6 -->
+<div class="group relative flex flex-col justify-between rounded-xl bg-white p-6 shadow-sm transition-all hover:shadow-lg dark:bg-[#16262c] dark:hover:bg-[#1a2e35] border border-gray-100 dark:border-[#233f48] hover:-translate-y-1">
+<div>
+<div class="mb-4 flex gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined text-[20px] fill-current">star_half</span>
+</div>
+<span class="material-symbols-outlined absolute top-6 right-6 text-4xl text-gray-200 dark:text-[#233f48]/50 rotate-180">format_quote</span>
+<p class="relative z-10 mb-6 text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                                    "Un designer qui comprend non seulement l'esthétique mais aussi les objectifs business. Notre taux de conversion a augmenté de 25% après la refonte."
+                                </p>
+</div>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-[#233f48]">
+<div class="h-12 w-12 rounded-full bg-cover bg-center ring-2 ring-primary/20" data-alt="Portrait of Paul Richard in a suit" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSesCPmDna9aoopXDGXhngR7uXhrghYQcppuIU_x3yvd_qo_s8YrWHuMFpXhYMx_T0Y_9NLjr9J2qD2bDcsKnkpYV0NSfQYTU-2OTl1MTQYTHb6ZVhpV7VAxqfDZ_wxOwY9F_k4HI0kN5NbakkJ1H-OplCr0HU5BmVBnP14i2Nh-CufDxFAwwAlF21Ili_aHj6lBZKtMFA14yzFD0EoDnVjZeWEcEICbrgC6jx-bUXAXcb0-hlBnaYIYVc8mdwaZhOTNPAnN4DhEk');"></div>
+<div>
+<p class="font-bold text-[#111e22] dark:text-white">Paul Richard</p>
+<p class="text-xs text-gray-500 dark:text-[#92bbc9]">Fondateur, E-Shop Plus</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-600 text-2xl">verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="mt-12 flex justify-center">
+<button class="flex items-center gap-2 rounded-full border border-gray-300 bg-transparent px-6 py-3 text-sm font-bold text-gray-700 hover:bg-gray-50 hover:text-primary dark:border-[#233f48] dark:text-white dark:hover:bg-[#16262c] dark:hover:border-primary transition-all">
+                            Voir plus de témoignages
+                            <span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Video Testimonial Section -->
+<section class="py-16 bg-white dark:bg-[#16262c]">
+<div class="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+<div class="mb-10 text-center md:text-left">
+<h3 class="text-2xl font-bold text-[#111e22] dark:text-white">En vidéo</h3>
+<p class="text-gray-500 dark:text-[#92bbc9] mt-2">Découvrez les interviews de nos partenaires majeurs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Video 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-gray-900 aspect-video cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center opacity-60 transition-transform duration-500 group-hover:scale-105" data-alt="Meeting room with people discussing" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5RyhVn7_hzAbHaqfKFPUGFUUxatVd26AciO3rXrnTmNlkm8uEw61Ck77Y148rC9BIc8_38Y9p2j05r_3gFbqP3etP40GhLHcE31OJN4k1HVmSBGUqn3zoRJP_HfvJAKAfv7cubjpvjgmfKTQ8H94uFOGTmU3lGetxtGhV-ZwqGsvxnDWjQYj_WKnHYJ-RQ1f1tOO5xyPxW4oL4xZCQiJCpOqeHprs-xjy5gDj4bhb-i4Nwus5g9tsZgWEm1K19dc6CLY_fFibAPI');"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/90 text-[#111e22] shadow-xl backdrop-blur-sm transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl ml-1">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6">
+<h4 class="text-lg font-bold text-white">Collaboration avec DigitalWave</h4>
+<p class="text-sm text-gray-300">Entretien avec le directeur marketing</p>
+</div>
+</div>
+<!-- Video 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-gray-900 aspect-video cursor-pointer">
+<div class="absolute inset-0 bg-cover bg-center opacity-60 transition-transform duration-500 group-hover:scale-105" data-alt="Modern office collaborative workspace" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAzXKdwkgMYdrzHlmyr2HxHLvuBmON4U-lUUWbPe4BCLDLAWml5BnBA3p0hABbrM_Hp8zwNFGDj0OySukPvhOu74lMsNlNbkp-PS9l7RKWCLkSfelT1m-VxWd5UTi-LRsS8St7ZAhwahxijD9Y5pmW98UaGMjbV1tEpnvW_DI45PDE_tsGcyden2mlAiQ9azqz6u7vr1a5jnH7KYCjH4qikZv14pn9tRYp-jDcXQq0nj7pB3sD0Pz2RwQkdThJMg1QK8UZ1PV0obLE');"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/90 text-[#111e22] shadow-xl backdrop-blur-sm transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl ml-1">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6">
+<h4 class="text-lg font-bold text-white">Refonte UX pour FinTech Pro</h4>
+<p class="text-sm text-gray-300">Étude de cas complète</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative overflow-hidden py-24 sm:py-32 bg-background-light dark:bg-background-dark">
+<!-- Decorative gradient -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-primary/5"></div>
+<div class="relative mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-2xl text-center">
+<h2 class="text-3xl font-bold tracking-tight text-[#111e22] dark:text-white sm:text-4xl mb-4">
+                            Prêt à écrire votre propre success story ?
+                        </h2>
+<p class="mx-auto mt-6 max-w-xl text-lg leading-8 text-gray-600 dark:text-[#92bbc9]">
+                            Rejoignez plus de 50 clients satisfaits et donnons vie à votre projet. Discutons de vos objectifs et de la manière dont je peux vous aider à les atteindre.
+                        </p>
+<div class="mt-10 flex items-center justify-center gap-x-6">
+<button class="flex items-center justify-center rounded-lg bg-primary px-8 py-3.5 text-base font-bold text-[#111e22] shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:-translate-y-0.5">
+                                Discuter de mon projet
+                            </button>
+<a class="text-sm font-semibold leading-6 text-[#111e22] dark:text-white flex items-center gap-1 group" href="#">
+                                Voir mon portfolio <span class="material-symbols-outlined text-base transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-gray-200 dark:border-[#233f48] bg-white dark:bg-[#0c161a] py-12">
+<div class="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<div class="flex size-6 items-center justify-center rounded bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-lg">diamond</span>
+</div>
+<span class="text-sm font-bold text-[#111e22] dark:text-white">AlexPortfolio</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">
+                        © 2023 AlexPortfolio. Tous droits réservés.
+                    </p>
+<div class="flex gap-6">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">LinkedIn</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">GitHub</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

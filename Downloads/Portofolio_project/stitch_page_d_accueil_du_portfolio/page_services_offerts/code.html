@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services Professionnels - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13b6ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101d22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom hover effect for service cards */
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: #13b6ec;
+            box-shadow: 0 10px 30px -10px rgba(19, 182, 236, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111e22] dark:text-white overflow-x-hidden w-full min-h-screen flex flex-col">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 w-full border-b border-[#233f48] bg-[#111e22]/90 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-[1280px] items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-[32px]">pentagon</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight">Portfolio</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#">Accueil</a>
+<a class="text-primary text-sm font-bold transition-colors" href="#">Services</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#">Projets</a>
+<a class="text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#">Avis</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-[#111e22] transition-colors hover:bg-primary/90">
+                    Me Contacter
+                </button>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative flex flex-col items-center justify-center py-20 px-4 md:px-8 bg-background-dark">
+<!-- Background Gradient Effect -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none">
+<div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl translate-y-1/2"></div>
+</div>
+<div class="relative z-10 max-w-4xl w-full text-center flex flex-col gap-6">
+<div class="inline-flex items-center justify-center gap-2 px-3 py-1 rounded-full bg-[#192d33] border border-[#233f48] w-fit mx-auto">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-medium text-primary uppercase tracking-wide">Expertise Professionnelle</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                Solutions Digitales <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Pour Votre Succès</span>
+</h1>
+<p class="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
+                Je transforme vos défis complexes en solutions numériques élégantes. Découvrez comment mon expertise peut propulser votre entreprise vers de nouveaux sommets.
+            </p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="flex-1 py-16 px-4 md:px-8 bg-background-dark">
+<div class="mx-auto max-w-[1280px]">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">Développement Web</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Création de sites web modernes, rapides et sécurisés. De la vitrine d'entreprise aux applications web complexes.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Sites responsives &amp; rapides</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Intégration CMS (Wordpress, etc.)</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Optimisation SEO technique</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Service Card 2 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">brush</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">UI/UX Design</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Conception d'interfaces intuitives centrées sur l'utilisateur pour maximiser l'engagement et la conversion.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Maquettes &amp; Prototypage</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Systèmes de Design (Design Systems)</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Audit d'expérience utilisateur</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Service Card 3 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">query_stats</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">Consulting Stratégique</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Accompagnement dans votre transformation digitale pour identifier les opportunités de croissance.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Audit de performance</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Roadmap produit</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Analyse concurrentielle</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Service Card 4 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">smartphone</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">Développement Mobile</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Création d'applications natives ou cross-platform pour iOS et Android, fluides et performantes.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>React Native / Flutter</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Publication sur les Stores</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Maintenance applicative</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Service Card 5 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">storefront</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">E-Commerce</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Déploiement de boutiques en ligne complètes pour vendre vos produits efficacement.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Shopify / WooCommerce</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Intégration de paiements</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Gestion des stocks</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Service Card 6 -->
+<article class="service-card group flex flex-col gap-6 rounded-xl border border-[#233f48] bg-[#152329] p-8 hover:bg-[#192d33]">
+<div class="flex h-14 w-14 items-center justify-center rounded-lg bg-[#192d33] border border-[#233f48] group-hover:border-primary/50 group-hover:bg-[#111e22] transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">build</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-white">Maintenance &amp; Support</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                            Assurance qualité continue pour garantir que vos outils digitaux restent opérationnels et à jour.
+                        </p>
+<ul class="mt-4 flex flex-col gap-2">
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Mises à jour de sécurité</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Sauvegardes régulières</span>
+</li>
+<li class="flex items-center gap-2 text-sm text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<span>Support technique prioritaire</span>
+</li>
+</ul>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Reviews Section (Social Proof) -->
+<section class="py-16 px-4 md:px-8 bg-background-dark border-t border-[#233f48]">
+<div class="mx-auto max-w-[960px] flex flex-col gap-10">
+<h2 class="text-2xl font-bold text-white text-center">Ce que disent mes clients</h2>
+<div class="grid gap-6 md:grid-cols-2">
+<!-- Review 1 -->
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-[#152329] border border-[#233f48]">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-[#233f48]" data-alt="Portrait of a smiling professional woman" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAz-YS6S2IwjBhx3cIzLFMoV8Ompbx_qeSKbKviMNzlSHmUzZCtx8T7IZQfimfAFV4li7lnzCAJpoy-96EOzaFbpzvjhWWuy1aSbRxe7m3fxeKggdIPXmL24faxc2SvmOOvg5SqRLa0b6-jb77dNIHAcaluzsjF6rOL6cfZNwYeiHuQix5IVuxIzx9tmnouU79bAMPuobNIv1uYP_ZCfdpXGHcXXHAyqzGK1JMJyZMvkn0zq_LH4QDuJ6E_kQ3C0NQPUHi9RP2cmq4");'></div>
+<div>
+<p class="text-white font-semibold">Alice Martin</p>
+<p class="text-[#92bbc9] text-xs">CEO, TechStart</p>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+</div>
+<p class="text-gray-300 text-sm italic">
+                        "Un travail exceptionnel sur la refonte de notre site web. Le design est magnifique et les performances sont au rendez-vous. Je recommande vivement !"
+                    </p>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-[#152329] border border-[#233f48]">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border border-[#233f48]" data-alt="Portrait of a male business owner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjZgUXhebA4YaU2LxbfbVIo2DxkZV_3NWUYNGNL-us6GWxddo2HY99lcYAMkURWNgEQg4XVna8As8SxDXxmDQy_P5CwqiMfxJgFD8-QWn6v2VjYoGZyqXuMeV7Uuubcr23qNQUYdObk5dIa7HFuCH49ZGVpKwG_XVcmqS6T-aKiRnIpgQBvTYt95JKB_ot4PahKkWp7ihWa5T_5mc_73Wz1kqpXM3ho8YrceUBGlGbfCwXfDWRhaJ8Z6j9T54OiGQpu3t7QExWu_8");'></div>
+<div>
+<p class="text-white font-semibold">Jean Dupont</p>
+<p class="text-[#92bbc9] text-xs">Fondateur, EcoSolutions</p>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-primary text-[20px]">star</span>
+<span class="material-symbols-outlined text-[#457a8c] text-[20px]">star</span>
+</div>
+<p class="text-gray-300 text-sm italic">
+                        "Excellent consultant qui a su identifier les points de blocage de notre croissance. Une expertise rare et précieuse pour notre développement."
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 px-4 md:px-8 bg-background-dark relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="relative z-10 mx-auto max-w-[960px] flex flex-col items-center text-center gap-8">
+<h2 class="text-3xl md:text-5xl font-black text-white tracking-tight max-w-[720px]">
+                Prêt à démarrer votre projet ?
+            </h2>
+<p class="text-gray-400 text-lg max-w-[600px]">
+                Discutons de vos besoins et transformons vos idées en une réalité digitale performante. Le premier devis est gratuit.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<button class="h-12 px-8 rounded-lg bg-primary text-[#111e22] text-base font-bold hover:bg-primary/90 transition-all transform hover:scale-105 shadow-lg shadow-primary/25">
+                    Demander un devis
+                </button>
+<button class="h-12 px-8 rounded-lg border border-[#233f48] bg-transparent text-white text-base font-bold hover:bg-[#192d33] transition-colors">
+                    Voir mon portfolio
+                </button>
+</div>
+</div>
+</section>
+<!-- Simple Footer -->
+<footer class="border-t border-[#233f48] bg-[#111e22] py-8 px-4 text-center">
+<p class="text-[#92bbc9] text-sm">© 2023 Portfolio Professionnel. Tous droits réservés.</p>
+</footer>
+</body></html>
