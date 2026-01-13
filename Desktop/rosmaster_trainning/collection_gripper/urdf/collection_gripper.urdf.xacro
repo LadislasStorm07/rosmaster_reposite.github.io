@@ -1,0 +1,151 @@
+<?xml version="1.0"?>
+<robot name="collection_gripper" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    
+    <!-- Propriétés -->
+    <xacro:property name="mesh_dir" value="package://collection_gripper/meshes"/>
+    <xacro:property name="pi" value="3.14159265359"/>
+    
+    <!-- ============================================ -->
+    <!-- BASE LINK (Bac Collecte - FIXE) -->
+    <!-- ============================================ -->
+    <link name="gripper_base">
+        <inertial>
+            <mass value="2.0"/>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/>
+        </inertial>
+        
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="${mesh_dir}/bac_collecte.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+            <material name="base_color">
+                <color rgba="0.8 0.8 0.8 1.0"/>
+            </material>
+        </visual>
+        
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="${mesh_dir}/bac_collecte.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+        </collision>
+    </link>
+    
+    <!-- ============================================ -->
+    <!-- PAILLETTE GAUCHE (Left Paddle) -->
+    <!-- ============================================ -->
+    <link name="paillette_left">
+        <inertial>
+            <mass value="0.5"/>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+        </inertial>
+        
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="${mesh_dir}/paillette_left.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+            <material name="paddle_color">
+                <color rgba="0.2 0.2 0.2 1.0"/>
+            </material>
+        </visual>
+        
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="${mesh_dir}/paillette_left.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+        </collision>
+    </link>
+    
+    <!-- ============================================ -->
+    <!-- PAILLETTE DROITE (Right Paddle) -->
+    <!-- ============================================ -->
+    <link name="paillette_right">
+        <inertial>
+            <mass value="0.5"/>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+        </inertial>
+        
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <!-- À remplacer par ton STL -->
+                <mesh filename="${mesh_dir}/paillette_right.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+            <material name="paddle_color">
+                <color rgba="0.2 0.2 0.2 1.0"/>
+            </material>
+        </visual>
+        
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="${mesh_dir}/paillette_right.STL" scale="0.001 0.001 0.001
+        </collision>
+    </link>
+    
+    <!-- ============================================ -->
+    <!-- JOINTS (Servo Motors - MG995) -->
+    <!-- ============================================ -->
+    
+    <!-- JOINT PAILLETTE GAUCHE -->
+    <joint name="paillette_left_joint" type="revolute">
+        <parent link="gripper_base"/>
+        <child link="paillette_left"/>
+        <!-- Position: côté gauche du bac, haut -->
+        <origin xyz="-0.15 0 0.10" rpy="0 0 0"/>
+        <!-- Rotation autour de l'axe Y (horizontal) -->
+        <axis xyz="0 1 0"/>
+        <!-- Limites: 0° (OPEN) à 180° (CLOSE) -->
+        <limit lower="0" upper="${pi}" effort="13" velocity="1.0"/>
+        <dynamics damping="0.1" friction="0.01"/>
+    </joint>
+    
+    <!-- JOINT PAILLETTE DROITE -->
+    <joint name="paillette_right_joint" type="revolute">
+        <parent link="gripper_base"/>
+        <child link="paillette_right"/>
+        <!-- Position: côté droit du bac, haut -->
+        <origin xyz="0.15 0 0.10" rpy="0 0 0"/>
+        <!-- Rotation autour de l'axe Y (horizontal) -->
+        <axis xyz="0 1 0"/>
+        <!-- Limites: 0° (OPEN) à 180° (CLOSE) -->
+        <limit lower="0" upper="${pi}" effort="13" velocity="1.0"/>
+        <dynamics damping="0.1" friction="0.01"/>
+    </joint>
+    
+    <!-- ============================================ -->
+    <!-- GAZEBO PLUGINS -->
+    <!-- ============================================ -->
+    
+    <!-- Joint State Publisher -->
+    <gazebo>
+        <plugin name="gazebo_ros_joint_state_publisher" filename="libgazebo_ros_joint_state_publisher.so">
+            <ros>
+                <namespace>/collection_gripper</namespace>
+            </ros>
+            <update_rate>50</update_rate>
+            <joint_name>paillette_left_joint</joint_name>
+            <joint_name>paillette_right_joint</joint_name>
+        </plugin>
+    </gazebo>
+    
+    <!-- Materials for Gazebo -->
+    <gazebo reference="gripper_base">
+        <material>Gazebo/Grey</material>
+    </gazebo>
+    
+    <gazebo reference="paillette_left">
+        <material>Gazebo/DarkGrey</material>
+    </gazebo>
+    
+    <gazebo reference="paillette_right">
+        <material>Gazebo/DarkGrey</material>
+    </gazebo>
+    
+</robot>

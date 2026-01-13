@@ -1,0 +1,123 @@
+Panels:
+  - Class: rviz_common/Displays
+    Help Height: 78
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Status1
+      Splitter Ratio: 0.5
+    Tree Height: 210
+  - Class: rviz_common/Selection
+    Name: Selection
+  - Class: rviz_common/Tool Properties
+    Expanded:
+      - /2D Goal Pose1
+      - /Publish Point1
+    Name: Tool Properties
+    Splitter Ratio: 0.588679
+  - Class: rviz_common/Views
+    Expanded:
+      - /Current View1
+    Name: Views
+    Splitter Ratio: 0.5
+
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Class: rviz_common/RobotModel
+      Collision Margin: 0.01
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expanded:
+          - gripper_base
+          - paillette_left
+          - paillette_right
+        Link Tree Style: Links in Alphabetic Order
+      Mass Properties:
+        Inertia: false
+        Mass: false
+      Name: RobotModel
+      Parent Link: ""
+      Show Links: true
+      Show Trail: false
+      State Topic: /joint_states
+      Visual Enabled: true
+    - Class: rviz_common/TF
+      Enabled: true
+      Frame Timeout: 15
+      Frames:
+        All Enabled: true
+      Marker Scale: 0.05
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: false
+      Tree:
+        {}
+      Update Interval: 0
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: gripper_base
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_common/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_common/MoveCamera
+    - Class: rviz_common/Select
+    - Class: rviz_common/FocusCamera
+    - Class: rviz_common/Measure
+      Class: rviz_common/SetInitialPose
+      Topic: /initialpose
+    - Class: rviz_common/SetGoal
+      Topic: /goal_pose
+    - Class: rviz_common/PublishPoint
+      Single click publishing: true
+      Topic: /clicked_point
+  Transformation:
+    Current: Fixed Frame
+  Value: true
+View:
+  Class: rviz_common/Orbit
+  Distance: 1.0
+  Enable Stereo Rendering:
+    Stereo Eye Separation: 0.06
+    Stereo Focal Distance: 1
+    Swap Stereo Eyes: false
+  Focal Point:
+    X: 0
+    Y: 0
+    Z: 0
+  Focal Shape Fixed Size: true
+  Focal Shape Size: 0.05
+  Invert Z Axis: false
+  Name: Current View
+  Near Clip Distance: 0.01
+  Pitch: 0.235398
+  Target Frame: <Fixed Frame>
+  Yaw: 0.785398
+Window Geometry:
+  Displays:
+    collapsed: false
+    height: 846
+    width: 1390
+  Height: 846
+  Hide Left Dock: false
+  Hide Right Dock: false
+  QMainWindow State: 000000ff00000000fd00000004000000000000016a00000342fc0200000009fb0000001200530065006c0065006300740069006f006e00000000410000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f0070006500720074006900650073010000025e000001b60000006700fffffffb0000000a00560069006500770073010000024100000163000000ad00fffffffb0000000c00430061006d006500720061000000015f000000c10000000000fffffffb0000000c00470072006100700068007300000001f4000000c10000000000fffffffb0000000a0054006f006f006c0073010000025e000001c60000005e00fffffffb0000000d00440069007300700006c006100790073010000010c00000342000002b700fffffffb0000001200440069006d0065006e00730069006f006e007300000002a9000000b00000000000ffffff000000342
+  Selection:
+    collapsed: false
+    height: 846
+    width: 301
+  Tool Properties:
+    collapsed: false
+    height: 0
+    width: 301
+  Views:
+    collapsed: false
+    height: 846
+    width: 301
